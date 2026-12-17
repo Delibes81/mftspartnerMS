@@ -17,12 +17,8 @@ const specialtyTeams = [
     title: "Soporte Técnico y Mesa de Ayuda",
     icon: UserGear,
     description: "Ingenieros enfocados en resolver incidentes diarios de hardware, administración de servidores locales/nube y soporte técnico inmediato. Son tu primer punto de contacto.",
-    certifications: [
-      "Microsoft Certified: Modern Desktop Administrator",
-      "CompTIA A+ / Network+ Certified",
-      "ITIL v4 Foundation in IT Service Management",
-      "VMware Certified Professional (VCP)"
-    ],
+    // Certificaciones confirmadas por MFTS (dic 2026): Hikvision, Grandstream, Unify y cableado estructurado.
+    certifications: [],
     skills: ["Windows Server", "Linux OS", "Virtualización (Hyper-V / VMware)", "Diagnóstico de Hardware", "Mesa de Ayuda (Múltiples Niveles)"],
     color: "from-blue-500/10 to-cyan-500/5",
     iconColor: "text-blue-500",
@@ -34,12 +30,11 @@ const specialtyTeams = [
     icon: ShareNetwork,
     description: "Especialistas dedicados al diseño, cableado estructurado, empalme de fibra óptica y administración avanzada de routers, switches y firewalls corporativos.",
     certifications: [
-      "Cisco CCNA / CCNP Routing & Switching",
-      "Ubiquiti Enterprise Wireless Admin (UEWA)",
-      "Fortinet Network Security Expert (NSE 4 / 5)",
-      "Certificación de Cableado Estructurado Panduit / CommScope"
+      "Certificación en Cableado Estructurado",
+      "Certificación Grandstream",
+      "Certificación Unify"
     ],
-    skills: ["Routing & Switching Avanzado", "Fibra Óptica Monomodo/Multimodo", "VLANs & QOS", "Fortinet Firewalls", "Sistemas Inalámbricos UniFi"],
+    skills: ["Routing & Switching Avanzado", "Fibra Óptica Monomodo/Multimodo", "VLANs & QOS", "Firewalls Corporativos", "Sistemas Inalámbricos UniFi"],
     color: "from-indigo-500/10 to-blue-500/5",
     iconColor: "text-indigo-500",
     bgColor: "bg-indigo-50"
@@ -50,10 +45,7 @@ const specialtyTeams = [
     icon: ShieldCheck,
     description: "Expertos en la instalación física e integración digital de videovigilancia IP, control de accesos biométrico y seguridad perimetral de instalaciones.",
     certifications: [
-      "Hikvision Certified Professional (HCSA)",
-      "Dahua Technology Certified Integrator",
-      "Certificación en Sistemas Biométricos ZKTeco",
-      "CompTIA Security+"
+      "Certificación Hikvision"
     ],
     skills: ["CCTV IP & Cámaras Térmicas", "Control de Acceso Biométrico / RFID", "Sistemas de Alarmas DSC / Bosch", "Almacenamiento NVR Redundante", "Instalaciones Industriales"],
     color: "from-rose-500/10 to-red-500/5",
@@ -129,7 +121,9 @@ export default function TeamSpecialties() {
                       {team.title.split(" y ")[0]}
                     </span>
                     <span className="block text-[10px] text-zinc-400 mt-0.5 uppercase tracking-wider font-semibold">
-                      {team.certifications.length} Certificaciones clave
+                      {team.certifications.length > 0
+                        ? `${team.certifications.length} ${team.certifications.length === 1 ? "Certificación clave" : "Certificaciones clave"}`
+                        : `${team.skills.length} Competencias clave`}
                     </span>
                   </div>
                   
@@ -181,6 +175,7 @@ export default function TeamSpecialties() {
                   </div>
 
                   {/* Certifications (Main visual trust point) */}
+                  {active.certifications.length > 0 && (
                   <div className="space-y-3">
                     <h5 className="text-[10px] font-bold uppercase tracking-widest text-zinc-400 font-mono flex items-center gap-1.5">
                       <Trophy size={12} className="text-amber-500" />
@@ -195,6 +190,7 @@ export default function TeamSpecialties() {
                       ))}
                     </ul>
                   </div>
+                  )}
 
                   {/* Skill Badges */}
                   <div className="space-y-3 pt-2">
