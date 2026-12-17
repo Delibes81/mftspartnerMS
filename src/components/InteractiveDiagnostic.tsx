@@ -166,7 +166,7 @@ export default function InteractiveDiagnostic() {
                   <div>
                     <h4 className="text-sm font-semibold uppercase text-zinc-400 tracking-wider">El Síntoma</h4>
                     <p className="mt-1 text-base text-zinc-800 font-medium leading-relaxed">
-                      "{current.problem}"
+                      &ldquo;{current.problem}&rdquo;
                     </p>
                   </div>
 

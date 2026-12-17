@@ -25,9 +25,11 @@ export default function Navbar() {
   }, []);
 
   // Close mobile menu on route change
-  useEffect(() => {
+  const [lastPath, setLastPath] = useState(pathname);
+  if (pathname !== lastPath) {
+    setLastPath(pathname);
     setIsOpen(false);
-  }, [pathname]);
+  }
 
   const navLinks = [
     { name: "Inicio", href: "/" },

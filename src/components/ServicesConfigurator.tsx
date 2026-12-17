@@ -1,14 +1,12 @@
 "use client";
 
 import React, { useState, useMemo } from "react";
-import { motion } from "framer-motion";
-import { 
-  Calculator, 
-  Desktop, 
-  Buildings, 
-  Check, 
+import {
+  Calculator,
+  Desktop,
+  Check,
   ArrowRight,
-  Sparkle
+  Sparkle,
 } from "@phosphor-icons/react";
 import Link from "next/link";
 
@@ -86,7 +84,7 @@ export default function ServicesConfigurator() {
   }, [selectedServices, computers, branches]);
 
   return (
-    <section className="py-20 bg-zinc-50 relative overflow-hidden">
+    <section className="py-24 bg-zinc-50 relative overflow-hidden">
       {/* Glow backgrounds */}
       <div className="absolute top-1/4 right-1/4 w-[400px] h-[400px] bg-tech-blue/5 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute bottom-1/4 left-1/4 w-[300px] h-[300px] bg-indigo-400/5 rounded-full blur-[100px] pointer-events-none" />

@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import GlassCard from "@/components/GlassCard";
@@ -13,7 +14,6 @@ import {
   CheckCircle,
   ArrowRight,
   WindowsLogo,
-  Sparkle
 } from "@phosphor-icons/react";
 import Link from "next/link";
 
@@ -120,7 +120,7 @@ export default function PartnerPage() {
             <motion.div
               initial={{ opacity: 0, x: -35 }}
               whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.5 }}
               className="lg:col-span-7 space-y-6 text-left"
             >
@@ -166,12 +166,13 @@ export default function PartnerPage() {
                 <div className="absolute -inset-4 rounded-[3rem] border border-dashed border-tech-blue/15 animate-[spin_180s_linear_infinite] pointer-events-none" />
                 
                 <div className="w-full h-full overflow-hidden rounded-[2rem] bg-zinc-50 relative">
-                  <img 
-                    src="/m365_cloud_ecosystem.png" 
-                    alt="Ecosistema Microsoft 365 Cloud de MFTS" 
-                    className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-                    loading="lazy"
-                  />
+                  <Image
+                  src="/m365_cloud_ecosystem.png"
+                  alt="Ecosistema Microsoft 365 Cloud de MFTS"
+                  fill
+                  sizes="(min-width: 1024px) 420px, 100vw"
+                  className="object-cover transition-transform duration-700 hover:scale-105"
+                />
                 </div>
               </div>
             </motion.div>
@@ -209,7 +210,7 @@ export default function PartnerPage() {
         </section>
 
         {/* Pricing/Plans Grid */}
-        <section className="bg-zinc-100/50 border-y border-zinc-200/40 py-20">
+        <section className="bg-zinc-100/50 border-y border-zinc-200/40 py-24">
           <div className="max-w-7xl mx-auto px-6">
             <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
               <h2 className="text-xs font-semibold uppercase tracking-widest text-tech-blue bg-tech-blue-light/50 px-4 py-1.5 rounded-full inline-block">
@@ -229,7 +230,7 @@ export default function PartnerPage() {
                   key={idx}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
+                  viewport={{ once: true, margin: "-100px" }}
                   transition={{ duration: 0.5, delay: idx * 0.1 }}
                   className="flex"
                 >
@@ -268,7 +269,7 @@ export default function PartnerPage() {
                       className={`mt-8 w-full flex items-center justify-center gap-2 py-3.5 rounded-xl font-semibold text-xs transition-all duration-200 ${
                         plan.popular
                           ? "bg-tech-blue hover:bg-tech-blue-hover text-white shadow-md hover:scale-[1.02] active:scale-[0.98]"
-                          : "bg-zinc-150 hover:bg-zinc-200 text-zinc-700"
+                          : "bg-zinc-200 hover:bg-zinc-200 text-zinc-700"
                       }`}
                     >
                       <span>Cotizar Licenciamiento</span>
@@ -285,7 +286,7 @@ export default function PartnerPage() {
         <M365CompareTable />
 
         {/* Cloud Migration Flow */}
-        <section className="py-20 max-w-7xl mx-auto px-6">
+        <section className="py-24 max-w-7xl mx-auto px-6">
           <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
             <h2 className="text-xs font-semibold uppercase tracking-widest text-tech-blue bg-tech-blue-light/50 px-4 py-1.5 rounded-full inline-block">
               Nuestro Proceso
@@ -306,7 +307,7 @@ export default function PartnerPage() {
             <motion.div
               initial={{ opacity: 0, y: 15 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.4 }}
               className="relative z-10 flex"
             >
@@ -325,7 +326,7 @@ export default function PartnerPage() {
             <motion.div
               initial={{ opacity: 0, y: 15 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.4, delay: 0.1 }}
               className="relative z-10 flex"
             >
@@ -344,7 +345,7 @@ export default function PartnerPage() {
             <motion.div
               initial={{ opacity: 0, y: 15 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.4, delay: 0.2 }}
               className="relative z-10 flex"
             >

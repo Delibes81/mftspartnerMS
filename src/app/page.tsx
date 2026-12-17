@@ -18,7 +18,7 @@ export default function Home() {
         <InteractiveDiagnostic />
 
         {/* Final High-Impact CTA Banner */}
-        <section className="py-20 bg-zinc-50 relative overflow-hidden">
+        <section className="py-24 bg-zinc-50 relative overflow-hidden">
           <div className="max-w-6xl mx-auto px-6">
             <div className="relative rounded-[2.5rem] bg-zinc-950 text-white p-8 md:p-16 overflow-hidden border border-zinc-800/80 shadow-2xl flex flex-col items-center text-center">
               {/* Glowing Background Accent */}

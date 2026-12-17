@@ -44,7 +44,7 @@ export default function PartnersMarquee() {
             animate={{ x: ["0%", "-50%"] }}
             transition={{
               ease: "linear",
-              duration: 150, // Aumentado significativamente para que vaya más lento
+              duration: 110, // Ajustado a 6 marcas para conservar la velocidad
               repeat: Infinity,
             }}
           >

@@ -129,22 +129,22 @@ export default function ServiciosPage() {
       <main className="flex-grow pt-24 pb-20 bg-zinc-50/50">
         
         {/* Hero Section */}
-        <section className="pt-16 pb-8 text-center max-w-7xl mx-auto px-6">
+        <section className="pt-16 md:pt-24 pb-8 text-center max-w-7xl mx-auto px-6">
           <motion.div
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
             className="space-y-4"
           >
-            <h1 className="text-xs font-semibold uppercase tracking-widest text-tech-blue bg-tech-blue-light/50 px-4 py-1.5 rounded-full inline-block">
+            <p className="text-xs font-semibold uppercase tracking-widest text-tech-blue bg-tech-blue-light/50 px-4 py-1.5 rounded-full inline-block">
               Portafolio Corporativo
-            </h1>
-            <h2 className="text-4xl sm:text-5xl font-extrabold text-zinc-950 tracking-tight max-w-3xl mx-auto leading-tight">
+            </p>
+            <h1 className="text-4xl sm:text-5xl font-extrabold text-zinc-950 tracking-tight max-w-3xl mx-auto leading-tight">
               Soluciones TI robustas para{" "}
               <span className="bg-gradient-to-r from-tech-blue to-blue-500 bg-clip-text text-transparent">
                 impulsar tu organización
               </span>
-            </h2>
+            </h1>
             <p className="text-lg text-zinc-600 max-w-2xl mx-auto leading-relaxed">
               Diseñamos e implementamos infraestructura tecnológica premium con estándares de clase mundial. Explora nuestros servicios especializados.
             </p>
@@ -282,7 +282,7 @@ export default function ServiciosPage() {
                       </Link>
                       <Link
                         href="/nosotros"
-                        className="inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-zinc-150 hover:bg-zinc-200 text-zinc-700 text-sm font-semibold transition-all duration-200"
+                        className="inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-zinc-200 hover:bg-zinc-200 text-zinc-700 text-sm font-semibold transition-all duration-200"
                       >
                         Sobre Nosotros
                       </Link>

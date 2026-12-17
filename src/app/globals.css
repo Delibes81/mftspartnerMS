@@ -17,7 +17,7 @@
   --animate-laser-scan: laser-scan 4s linear infinite;
   --animate-grid-drift: grid-drift 20s linear infinite;
   --animate-orb-glow: orb-glow 10s ease-in-out infinite;
-  --animate-border-draw: border-draw 4s linear infinite;
+  --animate-spin-slow: spin 8s linear infinite;
 }
 
 /* Keyframes */
@@ -145,3 +145,15 @@ html {
 }
 
 
+
+/* Respeta a quien pide menos movimiento en su sistema */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -2,16 +2,12 @@
 
 import React, { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { 
-  CheckCircle, 
-  Warning, 
-  Cpu as CpuIcon, 
-  Globe, 
-  Cloud, 
-  ShieldCheck, 
-  HardDrives,
-  User,
-  DotsThreeOutline
+import {
+  CheckCircle,
+  Cpu as CpuIcon,
+  Globe,
+  Cloud,
+  ShieldCheck,
 } from "@phosphor-icons/react";
 
 interface ServiceVisualsProps {

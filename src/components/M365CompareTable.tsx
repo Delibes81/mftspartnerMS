@@ -1,7 +1,10 @@
 "use client";
 
 import React, { useState } from "react";
-import { Check, X, ShieldCheck, Sparkle } from "@phosphor-icons/react";
+import {
+  Check,
+  X,
+} from "@phosphor-icons/react";
 
 const features = [
   { name: "Correo Exchange Corporativo (50 GB)", basic: true, standard: true, premium: true },
@@ -21,7 +24,7 @@ export default function M365CompareTable() {
   const [highlightedPlan, setHighlightedPlan] = useState<"basic" | "standard" | "premium">("standard");
 
   return (
-    <section className="py-20 bg-white relative overflow-hidden border-t border-zinc-200/40">
+    <section className="py-24 bg-white relative overflow-hidden border-t border-zinc-200/40">
       <div className="max-w-7xl mx-auto px-6">
         
         {/* Title */}

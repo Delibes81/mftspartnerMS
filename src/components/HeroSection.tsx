@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight, ShieldCheck, WindowsLogo } from "@phosphor-icons/react";
@@ -122,11 +123,13 @@ export default function HeroSection() {
                   <span className="text-[10px] font-bold text-zinc-700 tracking-wider uppercase">Sistemas Activos</span>
                 </div>
 
-                <img 
-                  src="/it_infrastructure_hero.png" 
-                  alt="Infraestructura y Soporte TI de MFTS" 
-                  className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-                  loading="eager"
+                <Image
+                  src="/it_infrastructure_hero.png"
+                  alt="Infraestructura y Soporte TI de MFTS"
+                  fill
+                  sizes="(min-width: 1024px) 420px, 100vw"
+                  className="object-cover transition-transform duration-700 hover:scale-105"
+                  priority
                 />
 
                 {/* Láser de Escaneo de arriba a abajo */}

@@ -153,7 +153,7 @@ export default function NosotrosPage() {
         </section>
 
         {/* Misión y Visión Grid */}
-        <section className="bg-zinc-100/50 border-y border-zinc-200/40 py-20">
+        <section className="bg-zinc-100/50 border-y border-zinc-200/40 py-24">
           <div className="max-w-7xl mx-auto px-6">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
 
@@ -161,7 +161,7 @@ export default function NosotrosPage() {
               <motion.div
                 initial={{ opacity: 0, x: -30 }}
                 whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.5 }}
               >
                 <GlassCard className="p-8 md:p-10 h-full flex flex-col justify-between border-blue-500/10 shadow-premium hover:border-blue-500/30">
@@ -176,7 +176,7 @@ export default function NosotrosPage() {
                       Proveer soluciones integrales de infraestructura de TI y soporte técnico de la más alta calidad, que impulsen la transformación digital y estabilidad operativa de nuestros clientes, convirtiéndonos en un pilar fundamental para el logro de sus objetivos corporativos.
                     </p>
                   </div>
-                  <div className="pt-6 border-t border-zinc-150/80 mt-6 flex items-center gap-2 text-xs text-tech-blue font-semibold uppercase tracking-wider">
+                  <div className="pt-6 border-t border-zinc-200/80 mt-6 flex items-center gap-2 text-xs text-tech-blue font-semibold uppercase tracking-wider">
                     <span>Enfoque en Resultados</span>
                     <Check size={14} />
                   </div>
@@ -187,7 +187,7 @@ export default function NosotrosPage() {
               <motion.div
                 initial={{ opacity: 0, x: 30 }}
                 whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.5 }}
               >
                 <GlassCard className="p-8 md:p-10 h-full flex flex-col justify-between border-indigo-500/10 shadow-premium hover:border-indigo-500/30">
@@ -202,7 +202,7 @@ export default function NosotrosPage() {
                       Consolidarnos como el referente de consultoría, servicios y licenciamiento de TI a nivel nacional, reconocidos por nuestra excelencia en servicio, innovación constante en soluciones en la nube e integridad en todas nuestras relaciones de negocio.
                     </p>
                   </div>
-                  <div className="pt-6 border-t border-zinc-150/80 mt-6 flex items-center gap-2 text-xs text-indigo-500 font-semibold uppercase tracking-wider">
+                  <div className="pt-6 border-t border-zinc-200/80 mt-6 flex items-center gap-2 text-xs text-indigo-500 font-semibold uppercase tracking-wider">
                     <span>Liderazgo Tecnológico</span>
                     <Check size={14} />
                   </div>
@@ -241,12 +241,12 @@ export default function NosotrosPage() {
                   key={idx}
                   initial={{ opacity: 0, y: 15 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
+                  viewport={{ once: true, margin: "-100px" }}
                   transition={{ duration: 0.4, delay: idx * 0.1 }}
                 >
                   <GlassCard className="p-6 h-full flex flex-col justify-between hover:border-zinc-300 transition-all duration-300">
                     <div className="space-y-4">
-                      <div className={`w-10 h-10 rounded-lg ${val.bgColor} flex items-center justify-center ${val.color} border border-zinc-150`}>
+                      <div className={`w-10 h-10 rounded-lg ${val.bgColor} flex items-center justify-center ${val.color} border border-zinc-200`}>
                         <Icon size={20} weight="fill" />
                       </div>
                       <h4 className="text-base font-bold text-zinc-950">

@@ -10,7 +10,6 @@ import {
   CheckCircle,
   Question
 } from "@phosphor-icons/react";
-import GlassCard from "./GlassCard";
 
 const faqs = [
   {
@@ -39,7 +38,7 @@ export default function ContactExtensions() {
   };
 
   return (
-    <section className="py-20 bg-zinc-50 relative overflow-hidden border-t border-zinc-200/40">
+    <section className="py-24 bg-zinc-50 relative overflow-hidden border-t border-zinc-200/40">
       
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">

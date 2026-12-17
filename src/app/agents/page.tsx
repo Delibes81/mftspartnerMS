@@ -89,7 +89,7 @@ export default async function AgentsPage() {
       <main className="flex-grow pt-24 pb-20 bg-zinc-50/50">
         
         {/* Intro Hero Header */}
-        <section className="py-12 md:py-16 text-center max-w-7xl mx-auto px-6">
+        <section className="py-16 md:py-24 text-center max-w-7xl mx-auto px-6">
           <div className="space-y-4 max-w-3xl mx-auto">
             <span className="text-xs font-semibold uppercase tracking-widest text-tech-blue bg-tech-blue-light/50 px-4 py-1.5 rounded-full inline-flex items-center gap-1.5">
               <Terminal size={14} />

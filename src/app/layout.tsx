@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import StructuredData from "@/components/StructuredData";
+import MotionProvider from "@/components/MotionProvider";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -36,14 +37,6 @@ export const metadata: Metadata = {
     description: 'Servicios integrales de TI para tu empresa. Soporte, redes, seguridad y licenciamiento Microsoft.',
     url: 'https://www.mattechservices.mx',
     siteName: 'MFTS',
-    images: [
-      {
-        url: '/images/og-image.jpg', // TODO: Reemplazar con ruta real
-        width: 1200,
-        height: 630,
-        alt: 'Soluciones TI y Soporte Técnico - MFTS',
-      },
-    ],
     locale: 'es_MX',
     type: 'website',
   },
@@ -51,8 +44,6 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'MFTS | Soluciones de TI y Soporte Técnico',
     description: 'Optimizamos la infraestructura tecnológica de tu empresa con servicios integrales de TI.',
-    creator: '@mfts_twitter', // TODO: Reemplazar
-    images: ['/images/twitter-image.jpg'], // TODO: Reemplazar
   },
   robots: {
     index: true,
@@ -64,9 +55,6 @@ export const metadata: Metadata = {
       'max-image-preview': 'large',
       'max-snippet': -1,
     },
-  },
-  verification: {
-    google: 'tu-codigo-de-verificacion-de-google', // TODO: Reemplazar con tu código de verificación
   },
 };
 
@@ -82,7 +70,7 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col bg-zinc-50 text-zinc-900 selection:bg-tech-blue/10 selection:text-tech-blue">
         <StructuredData />
-        {children}
+        <MotionProvider>{children}</MotionProvider>
       </body>
     </html>
   );

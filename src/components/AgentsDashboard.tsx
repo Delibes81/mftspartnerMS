@@ -19,7 +19,6 @@ import {
   Browser,
   Cloud,
   ShieldCheck,
-  Info
 } from "@phosphor-icons/react";
 
 interface Agent {

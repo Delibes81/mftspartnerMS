@@ -23,7 +23,7 @@ export default function ContactoPage() {
       <main className="flex-grow pt-24 pb-20 bg-zinc-50/50">
         
         {/* Intro Hero Header */}
-        <section className="py-12 md:py-16 text-center max-w-7xl mx-auto px-6">
+        <section className="py-16 md:py-24 text-center max-w-7xl mx-auto px-6">
           <motion.div
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -59,7 +59,7 @@ export default function ContactoPage() {
 
               {/* Teléfono de Soporte */}
               <GlassCard className="p-5 flex gap-4" hoverEffect={false}>
-                <div className="w-10 h-10 rounded-lg bg-blue-50 border border-blue-150 flex items-center justify-center text-tech-blue flex-shrink-0">
+                <div className="w-10 h-10 rounded-lg bg-blue-50 border border-blue-100 flex items-center justify-center text-tech-blue flex-shrink-0">
                   <Phone size={20} weight="fill" />
                 </div>
                 <div className="space-y-1 text-left">
@@ -78,7 +78,7 @@ export default function ContactoPage() {
 
               {/* Correo Electrónico */}
               <GlassCard className="p-5 flex gap-4" hoverEffect={false}>
-                <div className="w-10 h-10 rounded-lg bg-indigo-50 border border-indigo-150 flex items-center justify-center text-indigo-500 flex-shrink-0">
+                <div className="w-10 h-10 rounded-lg bg-indigo-50 border border-indigo-100 flex items-center justify-center text-indigo-500 flex-shrink-0">
                   <Envelope size={20} weight="fill" />
                 </div>
                 <div className="space-y-1 text-left">

@@ -74,7 +74,7 @@ const itemVariants = {
 
 export default function CompanyTimeline() {
   return (
-    <section className="py-20 bg-zinc-50 relative overflow-hidden border-t border-zinc-200/40">
+    <section className="py-24 bg-zinc-50 relative overflow-hidden border-t border-zinc-200/40">
 
       <div className="max-w-7xl mx-auto px-6">
 
