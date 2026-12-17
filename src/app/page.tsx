@@ -4,7 +4,6 @@ import HeroSection from "@/components/HeroSection";
 import PartnersMarquee from "@/components/PartnersMarquee";
 import ServicesSection from "@/components/ServicesSection";
 import InteractiveDiagnostic from "@/components/InteractiveDiagnostic";
-import TestimonialsSection from "@/components/TestimonialsSection";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 
@@ -17,7 +16,6 @@ export default function Home() {
         <PartnersMarquee />
         <ServicesSection />
         <InteractiveDiagnostic />
-        <TestimonialsSection />
 
         {/* Final High-Impact CTA Banner */}
         <section className="py-20 bg-zinc-50 relative overflow-hidden">

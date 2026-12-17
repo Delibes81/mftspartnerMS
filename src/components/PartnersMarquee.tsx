@@ -2,26 +2,24 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { 
-  WindowsLogo, 
-  Cpu, 
-  Globe, 
-  Shield, 
-  Cloud, 
+import {
+  WindowsLogo,
+  Truck,
   HardDrives,
   Desktop,
-  Link as LinkIcon
+  Database,
+  VideoCamera,
 } from "@phosphor-icons/react";
 
+// Partners y mayoristas confirmados por MFTS (dic 2026).
+// Antes de mostrar logos oficiales, confirmar permiso de uso de cada marca.
 const brands = [
-  { name: "Microsoft 365", icon: WindowsLogo, color: "text-[#0078D7]" },
-  { name: "Cisco Systems", icon: Cpu, color: "text-[#00B4D8]" },
-  { name: "Ubiquiti", icon: Globe, color: "text-[#0052FF]" },
-  { name: "Fortinet", icon: Shield, color: "text-[#C00000]" },
+  { name: "Microsoft", icon: WindowsLogo, color: "text-[#0078D7]" },
+  { name: "Ingram Micro", icon: Truck, color: "text-[#0057B8]" },
   { name: "Dell Technologies", icon: HardDrives, color: "text-[#0076CE]" },
-  { name: "Lenovo Enterprise", icon: Desktop, color: "text-[#E2231A]" },
-  { name: "Microsoft Azure", icon: Cloud, color: "text-[#0089D6]" },
-  { name: "Windows Server", icon: WindowsLogo, color: "text-[#0078D7]" },
+  { name: "Lenovo", icon: Desktop, color: "text-[#E2231A]" },
+  { name: "Synology", icon: Database, color: "text-[#4B4B4B]" },
+  { name: "Syscom", icon: VideoCamera, color: "text-[#E30613]" },
 ];
 
 export default function PartnersMarquee() {
@@ -30,7 +28,7 @@ export default function PartnersMarquee() {
     <section className="py-10 bg-white border-y border-zinc-200/50 overflow-hidden relative">
       <div className="max-w-7xl mx-auto px-6 mb-4 text-center">
         <p className="text-xs font-semibold uppercase tracking-widest text-zinc-400">
-          Tecnologías y Marcas de Confianza
+          Partners y Mayoristas
         </p>
       </div>
 
