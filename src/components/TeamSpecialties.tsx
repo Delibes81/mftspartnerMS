@@ -17,7 +17,7 @@ const specialtyTeams = [
     title: "Soporte Técnico y Mesa de Ayuda",
     icon: UserGear,
     description: "Ingenieros enfocados en resolver incidentes diarios de hardware, administración de servidores locales/nube y soporte técnico inmediato. Son tu primer punto de contacto.",
-    // Certificaciones confirmadas por MFTS (dic 2026): Hikvision, Grandstream, Unify y cableado estructurado.
+    // Certificaciones confirmadas por MFTS (dic 2026): Hikvision, Grandstream, UniFi (Ubiquiti) y cableado estructurado.
     certifications: [],
     skills: ["Windows Server", "Linux OS", "Virtualización (Hyper-V / VMware)", "Diagnóstico de Hardware", "Mesa de Ayuda (Múltiples Niveles)"],
     color: "from-blue-500/10 to-cyan-500/5",
@@ -32,7 +32,7 @@ const specialtyTeams = [
     certifications: [
       "Certificación en Cableado Estructurado",
       "Certificación Grandstream",
-      "Certificación Unify"
+      "Certificación UniFi (Ubiquiti)"
     ],
     skills: ["Routing & Switching Avanzado", "Fibra Óptica Monomodo/Multimodo", "VLANs & QOS", "Firewalls Corporativos", "Sistemas Inalámbricos UniFi"],
     color: "from-indigo-500/10 to-blue-500/5",
